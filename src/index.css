@@ -1,0 +1,23 @@
+/* Include Tailwind directives */
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+@import "tailwindcss";
+
+/* Custom CSS from the original index.html */
+.perspective-1000 {
+  perspective: 1000px;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+.backface-hidden {
+  backface-visibility: hidden;
+}
+@media (max-width: 1023px) {
+  .min-h-screen {
+    min-height: 100vh;
+    align-items: flex-start;
+  }
+}
